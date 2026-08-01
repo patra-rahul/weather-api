@@ -1,5 +1,12 @@
 # Weather App
 
+<img width="1468" height="759" alt="Screenshot 2026-08-01 at 12 45 13 PM" src="https://github.com/user-attachments/assets/fd58ba6f-642b-403c-924d-b7713dba2f54" />
+
+<img width="1468" height="759" alt="Screenshot 2026-08-01 at 12 45 27 PM" src="https://github.com/user-attachments/assets/270340f9-4e0e-4408-bcbb-886a93fee715" />
+
+
+Watch <a href="https://youtu.be/yha1L-CUoZQ" target="_blank">Demo Here</a>
+
 A basic weather application that lets users search for weather data by location and date range. The app uses a React frontend, an Express backend, and Redis caching for faster repeated requests.
 
 ## Features
